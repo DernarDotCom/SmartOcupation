@@ -1,0 +1,83 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="SmartOcupation" language="java" columnCount="1" pageWidth="595" pageHeight="842" orientation="Landscape" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="0d74926d-9c2c-4614-8baf-80f691c2cbf9">
+	<property name="com.jaspersoft.studio.unit." value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageHeight" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.topMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.bottomMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.leftMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.rightMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnSpacing" value="pixel"/>
+	<parameter name="Alquiler" class="com.mycompany.smartocupation.TablaViviendaAlquiler"/>
+	<query language="sql"><![CDATA[]]></query>
+	<background splitType="Stretch"/>
+	<title height="226" splitType="Stretch">
+		<element kind="staticText" uuid="895eba5b-6953-46a1-b784-a1cbacb1641b" x="60" y="70" width="430" height="86" fontName="Comic Sans MS" fontSize="29.0" bold="true" underline="true" hTextAlign="Center">
+			<text><![CDATA[SMART OCUPATION REPORT]]></text>
+		</element>
+	</title>
+	<detail>
+		<band height="254" splitType="Stretch">
+			<element kind="textField" uuid="3136130c-bec9-4e23-818b-747fccccbc8e" x="150" y="10" width="120" height="20">
+				<expression><![CDATA[$P{Alquiler}.getCodRef()]]></expression>
+			</element>
+			<element kind="textField" uuid="4573410c-ab9c-4137-b69c-ce4079f0f38d" x="458" y="10" width="120" height="21">
+				<expression><![CDATA[$P{Alquiler}.getNumExp()]]></expression>
+			</element>
+			<element kind="staticText" uuid="a7348c1d-1939-4a86-8d8e-ba44b4efde56" x="30" y="10" width="110" height="20" bold="true">
+				<text><![CDATA[Código de referencia: ]]></text>
+			</element>
+			<element kind="staticText" uuid="043f46b1-1b31-43d5-a3fa-516119d98c1f" x="328" y="10" width="120" height="21" bold="true">
+				<text><![CDATA[Número de expediente: ]]></text>
+			</element>
+			<element kind="staticText" uuid="763f8836-7d0c-4225-a620-3777d1c4e1ad" x="30" y="50" width="90" height="20" bold="true">
+				<text><![CDATA[Fecha de entrada:]]></text>
+			</element>
+			<element kind="staticText" uuid="7a8ce26f-aeab-4cd2-8c84-475c75dabefa" x="328" y="50" width="80" height="20" bold="true">
+				<text><![CDATA[Fecha de salida:]]></text>
+			</element>
+			<element kind="textField" uuid="b2aa2213-9e6a-4560-8664-8b6012d95f0e" x="130" y="50" width="125" height="21">
+				<expression><![CDATA[new java.text.SimpleDateFormat("dd/MM/yyyy").format($P{Alquiler}.getFechaEnt())]]></expression>
+			</element>
+			<element kind="textField" uuid="3c0e8d4b-9de4-4738-96e5-db03eaf9ebc4" x="418" y="49" width="129" height="21">
+				<expression><![CDATA[new java.text.SimpleDateFormat("dd/MM/yyyy").format($P{Alquiler}.getTiempoEst())]]></expression>
+			</element>
+			<element kind="staticText" uuid="ec6110d2-ca47-41ad-a1f8-b0db63fc5d71" x="210" y="100" width="88" height="22" bold="true">
+				<text><![CDATA[Estado del cobro:]]></text>
+			</element>
+			<element kind="textField" uuid="ad28c2de-a9a5-46bf-8267-bafe605eb79e" x="318" y="100" width="140" height="22">
+				<expression><![CDATA[$P{Alquiler}.getEstadoCobro()]]></expression>
+			</element>
+			<element kind="staticText" uuid="23fe85e0-8dcd-4340-8b19-a1cde6c24c98" x="329" y="150" width="79" height="20" bold="true">
+				<text><![CDATA[DNI del cliente:]]></text>
+			</element>
+			<element kind="staticText" uuid="398af730-a47b-4fa5-9b09-a28430b94e45" x="30" y="190" width="100" height="20" bold="true">
+				<text><![CDATA[Teléfono del cliente: ]]></text>
+			</element>
+			<element kind="staticText" uuid="987c9e90-9e76-4840-bdf4-408aa2226b9f" x="329" y="190" width="60" height="20" bold="true">
+				<text><![CDATA[Facturación:]]></text>
+			</element>
+			<element kind="textField" uuid="d4762ff3-5aaf-44f1-a9d7-cdd23091d93d" x="140" y="150" width="150" height="20">
+				<expression><![CDATA[$P{Alquiler}.getNombrecliente()]]></expression>
+			</element>
+			<element kind="textField" uuid="729a954c-bc9b-4d60-a921-4b4f321451f5" x="419" y="150" width="129" height="20">
+				<expression><![CDATA[$P{Alquiler}.getDniCliente()]]></expression>
+			</element>
+			<element kind="textField" uuid="05e2f877-7cc7-4e80-8f7c-7ea647b7ca55" x="140" y="190" width="130" height="20">
+				<expression><![CDATA[$P{Alquiler}.getTlfCliente()]]></expression>
+			</element>
+			<element kind="textField" uuid="33105104-3bc9-4496-9ea2-523f22db07cd" x="399" y="190" width="130" height="20">
+				<expression><![CDATA[$P{Alquiler}.getFacturacion()]]></expression>
+			</element>
+			<element kind="staticText" uuid="519a4ff2-28c9-4550-b9f0-b023b86e00f3" x="30" y="150" width="100" height="20" bold="true">
+				<text><![CDATA[Nombre del cliente:]]></text>
+			</element>
+		</band>
+	</detail>
+	<pageFooter height="27" splitType="Stretch">
+		<element kind="staticText" uuid="7ef307ce-ec3c-4b88-9ff3-da3cb6ce0f64" x="430" y="7" width="134" height="20" bold="true">
+			<text><![CDATA[©Smart Ocupation S.L 2025]]></text>
+		</element>
+	</pageFooter>
+</jasperReport>
